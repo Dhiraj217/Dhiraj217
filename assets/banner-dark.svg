@@ -1,0 +1,82 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Dhiraj Rajai — DMR Developers: Engineering Software, crafting Interfaces">
+  <defs>
+    <pattern id="dot-grid-dark" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#F6F7FB" fill-opacity="0.08" />
+    </pattern>
+    <linearGradient id="dmr-tri-grad-dark" x1="0" y1="0" x2="180" y2="76" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFADAD" />
+      <stop offset="25%" stop-color="#FFD6A5" />
+      <stop offset="50%" stop-color="#CAFFBF" />
+      <stop offset="75%" stop-color="#9BF6FF" />
+      <stop offset="100%" stop-color="#BDB2FF" />
+    </linearGradient>
+    <linearGradient id="tri-rule-dark" x1="48" y1="0" x2="1152" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#BDB2FF" stop-opacity="0.55" />
+      <stop offset="35%" stop-color="#9BF6FF" stop-opacity="0.55" />
+      <stop offset="70%" stop-color="#CAFFBF" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#FFADAD" stop-opacity="0.55" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Deep Ink Ground -->
+  <rect width="1200" height="320" rx="28" fill="#0D111A" />
+  <rect x="14" y="14" width="1172" height="292" rx="22" fill="#141824" stroke="#F6F7FB" stroke-opacity="0.14" stroke-width="1.5" />
+  <rect x="14" y="14" width="1172" height="292" rx="22" fill="url(#dot-grid-dark)" />
+
+  <!-- Top Status Pills -->
+  <rect x="48" y="38" width="276" height="28" rx="14" fill="#BDB2FF" fill-opacity="0.16" stroke="#BDB2FF" stroke-opacity="0.55" stroke-width="1" />
+  <circle cx="65" cy="52" r="3.5" fill="#BDB2FF" />
+  <text x="77" y="56" fill="#BDB2FF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.4">DHIRAJ RAJAI · DMR DEVELOPERS</text>
+
+  <rect x="336" y="38" width="144" height="28" rx="14" fill="#CAFFBF" fill-opacity="0.14" stroke="#CAFFBF" stroke-opacity="0.5" stroke-width="1" />
+  <text x="408" y="56" text-anchor="middle" fill="#CAFFBF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.4">BHAVNAGAR, IN</text>
+
+  <rect x="492" y="38" width="208" height="28" rx="14" fill="#FDFFB6" fill-opacity="0.14" stroke="#FDFFB6" stroke-opacity="0.5" stroke-width="1" />
+  <text x="596" y="56" text-anchor="middle" fill="#FDFFB6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.4">OPEN TO SWE &amp; DESIGN</text>
+
+  <!-- DMR Monogram (Top Right) -->
+  <g transform="translate(1042, 32) scale(0.62)">
+    <path d="M14 14 V62 M14 14 H28 C44 14 52 24 52 38 C52 52 44 62 28 62 H14" stroke="#F6F7FB" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M70 62 V14 L92 42 L114 14 V62" stroke="#F6F7FB" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M134 62 V14 H156 C166 14 172 20 172 28 C172 36 166 42 156 42 H134 M153 42 L172 62" stroke="#F6F7FB" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M14 71 H172" stroke="url(#dmr-tri-grad-dark)" stroke-width="3.2" stroke-linecap="round" />
+  </g>
+
+  <!-- Editorial Headline -->
+  <text x="48" y="131" fill="#F6F7FB" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="-0.8">Engineering</text>
+
+  <rect x="292" y="92" width="202" height="52" rx="14" fill="#BDB2FF" fill-opacity="0.18" stroke="#BDB2FF" stroke-opacity="0.5" stroke-width="1" />
+  <text x="393" y="130" text-anchor="middle" fill="#BDB2FF" font-family="Georgia, 'Times New Roman', serif" font-size="39" font-style="italic" font-weight="400">Software,</text>
+
+  <text x="509" y="131" fill="#F6F7FB" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="-0.8">crafting</text>
+
+  <rect x="676" y="92" width="224" height="52" rx="14" fill="#FFADAD" fill-opacity="0.18" stroke="#FFADAD" stroke-opacity="0.5" stroke-width="1" />
+  <text x="788" y="130" text-anchor="middle" fill="#FFADAD" font-family="Georgia, 'Times New Roman', serif" font-size="39" font-style="italic" font-weight="400">Interfaces.</text>
+
+  <!-- Subtitle -->
+  <text x="48" y="179" fill="#C4CCDF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="500">
+    Full-Stack Software Engineer · UI/UX &amp; Brand Designer · B.Tech CS &amp; Design + IoT Minor @ GCET
+  </text>
+
+  <!-- Divider -->
+  <line x1="48" y1="208" x2="1152" y2="208" stroke="url(#tri-rule-dark)" stroke-width="1.5" />
+
+  <!-- Bottom Three-Worlds Cards -->
+  <!-- 01 Logic -->
+  <rect x="48" y="226" width="352" height="58" rx="14" fill="#1B2133" stroke="#F6F7FB" stroke-opacity="0.12" stroke-width="1" />
+  <circle cx="68" cy="245" r="4" fill="#BDB2FF" />
+  <text x="80" y="249" fill="#BDB2FF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.5">01 · FULL-STACK &amp; SYSTEMS</text>
+  <text x="64" y="270" fill="#E4E8F4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Next.js · TypeScript · Python · Django · FastAPI</text>
+
+  <!-- 02 Craft -->
+  <rect x="424" y="226" width="352" height="58" rx="14" fill="#1B2133" stroke="#F6F7FB" stroke-opacity="0.12" stroke-width="1" />
+  <circle cx="444" cy="245" r="4" fill="#FFADAD" />
+  <text x="456" y="249" fill="#FFADAD" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.5">02 · UI/UX &amp; VISUAL CRAFT</text>
+  <text x="440" y="270" fill="#E4E8F4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Figma Systems · Illustrator · Photoshop · Print</text>
+
+  <!-- 03 Physical / AI -->
+  <rect x="800" y="226" width="352" height="58" rx="14" fill="#1B2133" stroke="#F6F7FB" stroke-opacity="0.12" stroke-width="1" />
+  <circle cx="820" cy="245" r="4" fill="#CAFFBF" />
+  <text x="832" y="249" fill="#CAFFBF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.5">03 · OPTIMIZATION, AI &amp; IOT</text>
+  <text x="816" y="270" fill="#E4E8F4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">OR-Tools CP-SAT · Text-to-SQL · B2B · ESP32</text>
+</svg>
